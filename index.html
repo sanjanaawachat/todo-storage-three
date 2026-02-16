@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO-3</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        body {
+            background-color: rgb(2, 26, 47);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container mt-5">
+
+        <div>
+            <h2 style="text-align: center;color: white;">TODOTASK - 3🎉</h2>
+        </div>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body">
+                        <form id="todoform">
+                            <div class="form-group">
+                                <label for="todoitem">TODOITEM</label>
+                                <input type="text" name="todoitem" id="todoitem" class="form-control" required>
+                            </div><br>
+                            <button id="addbtn" type="submit"
+                                class="btn  btn-outline-primary btn-block  form-control">ADD
+                                BTN</button>
+                            <button id="updatebtn" type="button"
+                                class="btn  btn-outline-success  d-none form-control">UPDATE
+                                BTN</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body" id="todocontainer">
+
+                    </div>
+                    <p id="msg" class="text-center text-danger">
+                        <strong>No Tododata available added YET!!!!!</strong>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./app.js"></script>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+</body>
+
+</html>
